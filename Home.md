@@ -1,1 +1,3 @@
-Welcome to the Neyo_Thakkar wiki!
+# Welcome to Neyo Thakkar's Wiki!
+
+I like summers :)

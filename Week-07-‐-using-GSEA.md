@@ -1,4 +1,4 @@
-## Week 7 - GSEA Practice
+## Week 07 - GSEA Practice
 
 ### GSEA Parameters
 
